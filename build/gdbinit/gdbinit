@@ -1,0 +1,2 @@
+source C:/ESP/webserver/build/gdbinit/symbols
+source C:/ESP/webserver/build/gdbinit/connect
